@@ -1,0 +1,66 @@
+{
+  "topic": "Markdown for AI Communication",
+  "description": "Generated from General-Agents-Foundations Chapter 2: Why Markdown Matters for AI Communication",
+  "cards": [
+    {
+      "question": "What is markdown and why is it important for AI communication?",
+      "answer": "Markdown is structured text that humans can read easily but computers can also parse perfectly. It's important for AI communication because it removes ambiguity—structure (headings, lists) tells AI exactly what each section means, leading to more accurate code generation."
+    },
+    {
+      "question": "What is the difference between unstructured text and structured markdown when describing a project to AI?",
+      "answer": "Unstructured text (paragraphs) forces AI to guess at features, requirements, and order. Structured markdown uses explicit labels (headings, lists, numbered steps) that remove ambiguity, allowing AI to identify exactly how many features exist, what's required vs optional, and the sequence of operations."
+    },
+    {
+      "question": "What are the three layers of AI-Driven Development (AIDD) and which layer does markdown belong to?",
+      "answer": "Layer 1: Intent Layer (human writes specifications in markdown), Layer 2: Reasoning Layer (AI figures out how to implement), Layer 3: Implementation Layer (AI generates code). Markdown is Layer 1—it represents your intent and keeps you in control of what gets built."
+    },
+    {
+      "question": "Why do most GitHub repositories use README.md files in markdown instead of plain .txt or Word documents?",
+      "answer": "Markdown renders nicely on GitHub as formatted webpages, is readable as plain text (no special software needed), is version-control friendly (git tracks changes line-by-line), and is the standard developers expect. It's both human-readable and machine-parseable."
+    },
+    {
+      "question": "What is the 'Intent Layer Philosophy' in AIDD?",
+      "answer": "You control the specification; AI implements it. The specification represents your intent—the authoritative definition of what should be built. Change the spec, and the AI rebuilds to match. This keeps you in control: the implementation must match the specification, not the other way around."
+    },
+    {
+      "question": "What are the two common markdown flavors and how do they differ?",
+      "answer": "CommonMark is the base standard. GitHub Flavored Markdown (GFM) extends CommonMark with tables, task lists (- [ ]), and strikethrough (~~text~~). Most tools support GFM, so these extensions work almost everywhere."
+    },
+    {
+      "question": "Why does structured markdown help AI at the technical (tokenization) level?",
+      "answer": "LLMs process text as 'tokens' (small chunks of words/characters). Structured markdown gives clearer token boundaries and 'attention cues.' A heading like '## Features' tells the model that everything below relates to features. Lists create natural separations. This helps the AI's attention mechanism focus on relevant sections."
+    },
+    {
+      "question": "What is the 'Specification Quality Effect' demonstrated in the weather app example?",
+      "answer": "The same requirements given as an unstructured paragraph produced basic, incomplete code (missing humidity, wind speed, error handling). The structured markdown version with the same requirements produced complete code with all 4 features, proper user flow, and error handling—because AI could see each requirement as a distinct item."
+    },
+    {
+      "question": "What are four real-world scenarios where you'll use markdown in AI-native development?",
+      "answer": "1) GitHub README files (explaining projects), 2) Specifications for AI agents (describing features and expected output), 3) Documentation sites (Docusaurus, etc.), 4) AI chat prompts (formatting requests with structure for better results)."
+    },
+    {
+      "question": "What is the dual nature of markdown that makes it powerful for AI-native development?",
+      "answer": "Markdown is both human-readable (no special software needed, just plain text) and machine-parseable (has enough structure for AI to extract meaning). This dual nature makes it the universal format for specifications, documentation, and AI communication."
+    },
+    {
+      "question": "What are the four steps of the AI Verification Framework?",
+      "answer": "1) Check against what you know (compare to lesson rules), 2) Ask AI to explain its reasoning (don't accept 'yes' without explanation), 3) Test specific claims (try rendering yourself, check CommonMark spec), 4) Cross-reference (ask different AI or search GitHub repos). AI makes mistakes—verification is critical."
+    },
+    {
+      "question": "What is the key mental model for understanding structured vs unstructured text?",
+      "answer": "Structured text (markdown) removes ambiguity by using explicit labels (headings, lists) that AI agents can parse. Unstructured paragraphs force AI to guess. Think of it like files: messy drawer vs labeled folders—a person can find things either way, but a robot needs clear labels."
+    },
+    {
+      "question": "What common mistake should you avoid when treating markdown in AI-native development?",
+      "answer": "Don't treat markdown as 'just formatting'—it's a specification language that AI parses. Writing unstructured paragraphs when structure (lists, headings) would clarify scope is another common mistake. Also avoid mixing explicit requirements with vague descriptions in the same specification."
+    },
+    {
+      "question": "What essential markdown elements are covered in Lessons 2-4 for writing specifications?",
+      "answer": "Lesson 2: Headings (creating document hierarchy), Lesson 3: Lists (organizing features and steps), Lesson 4: Code blocks (showing examples and expected output). Lesson 5 combines these with links and images into a complete specification."
+    },
+    {
+      "question": "What does 'semantic meaning in structure' mean in the context of markdown and AI?",
+      "answer": "Headings and lists communicate semantic meaning beyond visual formatting. AI extracts this structure to understand scope, dependencies, and relationships between requirements. A heading like '## Features' creates a semantic boundary that tells AI 'everything below this relates to features.'"
+    }
+  ]
+}

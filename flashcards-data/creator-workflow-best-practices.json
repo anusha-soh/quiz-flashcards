@@ -1,0 +1,198 @@
+{
+  "topic": "The Creator's Workflow: Claude Code Best Practices",
+  "description": "Boris Cherny's production workflow patterns for maximizing Claude Code effectiveness",
+  "cards": [
+    {
+      "question": "What is the fundamental constraint that unifies all Claude Code best practices?",
+      "answer": "Claude's context window fills up fast, and performance degrades as it fills. Every technique traces back to managing this constraint."
+    },
+    {
+      "question": "According to Boris Cherny, what is 'the single biggest productivity unlock' when using Claude Code?",
+      "answer": "Running multiple isolated parallel sessions. Boris maintains 15-20 concurrent sessions, but users should start with 2-3."
+    },
+    {
+      "question": "Why do parallel sessions work better than switching contexts in a single session?",
+      "answer": "Switching contexts loses Claude's memory of the conversation. Parallel directories maintain separate context windows for each workstream."
+    },
+    {
+      "question": "What is Plan Mode and when should you use it according to Boris Cherny?",
+      "answer": "Plan Mode (Shift+Tab twice) is used for every non-trivial task. You iterate on the plan until solid, then switch to auto-accept for execution."
+    },
+    {
+      "question": "What should you do the moment something goes wrong during execution?",
+      "answer": "Switch back to Plan Mode and re-plan. Don't keep pushing through a confused execution."
+    },
+    {
+      "question": "What is the 'Claude-Reviews-Claude' pattern?",
+      "answer": "One session creates an implementation plan, then a second session with fresh context reviews it critically as a staff engineer would, catching blind spots the writer missed."
+    },
+    {
+      "question": "Why does the Claude-Reviews-Claude pattern work effectively?",
+      "answer": "Fresh context catches blind spots. The reviewer hasn't seen the exploration that led to the plan, so it surfaces different concerns without sunk-cost fallacy."
+    },
+    {
+      "question": "How does Boris Cherny's team use CLAUDE.md files?",
+      "answer": "They maintain a shared CLAUDE.md checked into git. When Claude makes a mistake, they document it immediately so Claude knows not to repeat it."
+    },
+    {
+      "question": "What is the 'magic phrase' to make Claude self-improve its rules?",
+      "answer": "'Update your CLAUDE.md so you don't make that mistake again.' Claude is eerily good at writing rules for itself."
+    },
+    {
+      "question": "Why is Claude better at writing rules than humans?",
+      "answer": "Claude understands the exact context of what went wrong, knows which variations to prevent, and the rule is immediately testable."
+    },
+    {
+      "question": "What is the Claude Code team's heuristic for when to create a skill?",
+      "answer": "'If you do something more than once a day, turn it into a skill.'"
+    },
+    {
+      "question": "What is a session-end review skill and when should you run it?",
+      "answer": "A skill that reviews what was accomplished while context is fresh. Run it at the end of every session before closing to capture insights that would otherwise be lost."
+    },
+    {
+      "question": "What are the four elements a session-end review skill should capture?",
+      "answer": "1) Key decisions made, 2) Open questions or uncertainties, 3) Follow-up tasks, 4) Insights worth capturing in CLAUDE.md"
+    },
+    {
+      "question": "What are some examples of specialized subagents Boris Cherny uses?",
+      "answer": "code-simplifier, verify-app, build-validator, code-architect. He thinks of subagents as automating the most common workflows for PRs."
+    },
+    {
+      "question": "What is the 'investigation pattern' for using subagents?",
+      "answer": "Use subagents to explore and read files in their own context window, then report back summaries. This keeps your main context clean."
+    },
+    {
+      "question": "What phrase can you append to requests to parallelize work with subagents?",
+      "answer": "'use subagents' - Claude will spin up multiple subagents to tackle different aspects simultaneously."
+    },
+    {
+      "question": "According to Boris, what is 'probably the most important thing to get great results out of Claude Code'?",
+      "answer": "Give Claude a way to verify its work. With feedback loops, quality improves 2-3x. 'You don't trust AI output—you instrument it.'"
+    },
+    {
+      "question": "What is an example of a PostToolUse hook from Boris's team?",
+      "answer": "A hook that runs the formatter after every Write or Edit: {\"PostToolUse\": {\"matcher\": \"Write|Edit\", \"command\": \"bun run format || true\"}}"
+    },
+    {
+      "question": "Why does Boris avoid --dangerously-skip-permissions?",
+      "answer": "Skip permissions trades safety for convenience. Pre-allowed permissions via /permissions give convenience while maintaining safety boundaries."
+    },
+    {
+      "question": "What is the core pattern for autonomous problem solving with Claude?",
+      "answer": "Give Claude the problem, not the solution. Describe the outcome you want, not exact steps. Claude often finds better solutions than you would specify."
+    },
+    {
+      "question": "What is the 'escape mediocre solutions' prompt?",
+      "answer": "'Knowing everything you know now, scrap this and create the elegant solution.' This leverages accumulated context to find better approaches."
+    },
+    {
+      "question": "What is the purpose of challenge prompts like 'Grill me on these changes'?",
+      "answer": "They force verification before completion. Claude tests your work and doesn't merge until you pass, catching issues you might miss."
+    },
+    {
+      "question": "What does the /statusline command provide?",
+      "answer": "It shows context usage and current git branch at a glance, helping you decide when to /clear or start fresh."
+    },
+    {
+      "question": "What is the benefit of voice dictation when prompting Claude?",
+      "answer": "You speak 3x faster than you type, and prompts get way more detailed. More detail = better output."
+    },
+    {
+      "question": "How can Claude become your research interface?",
+      "answer": "Describe what you want to know, Claude figures out how to get it. If there's a way to access data (CLI, MCP, API, files), Claude can query it conversationally."
+    },
+    {
+      "question": "Why does Boris use Opus 4.5 with thinking for everything?",
+      "answer": "Counterintuitively, it's faster overall. A 'wrong fast answer' costs more time than a 'right slow answer.' Opus requires less correction and iteration."
+    },
+    {
+      "question": "What are the key session management commands for course correction?",
+      "answer": "Esc (stop mid-action), Esc+Esc or /rewind (restore previous state), /clear (reset context between unrelated tasks)"
+    },
+    {
+      "question": "When should you /clear a session?",
+      "answer": "If you've corrected Claude more than twice on the same issue, the context is cluttered with failed approaches. Start fresh with a more specific prompt."
+    },
+    {
+      "question": "What percentage of sessions does Boris abandon and why is this normal?",
+      "answer": "10-20% of sessions are abandoned when they hit unexpected scenarios. Sometimes starting fresh is faster than recovering a confused session."
+    },
+    {
+      "question": "How do you enable Learning Mode in Claude Code?",
+      "answer": "Run /config and set output style to 'Explanatory' or 'Learning'. Claude then explains the WHY behind its changes, not just what it did."
+    },
+    {
+      "question": "What can you ask Claude to create for understanding unfamiliar codebases?",
+      "answer": "Generate a visual HTML presentation with diagrams showing flows, code snippets for key functions, and common gotchas. Or request ASCII diagrams for quick understanding."
+    },
+    {
+      "question": "What is the 'kitchen sink session' failure pattern?",
+      "answer": "Started with one task, asked unrelated questions, now context is cluttered. Fix: /clear between unrelated tasks."
+    },
+    {
+      "question": "What is the 'correction spiral' failure pattern?",
+      "answer": "Corrected Claude twice, still wrong, correcting again. Fix: After 2 failed corrections, /clear and rewrite the initial prompt."
+    },
+    {
+      "question": "What is the 'over-specified CLAUDE.md' failure pattern?",
+      "answer": "Claude ignores instructions; important rules get lost. Fix: Ruthlessly prune. If Claude already does it correctly, delete the rule."
+    },
+    {
+      "question": "What is the 'trust-then-verify gap' failure pattern?",
+      "answer": "Plausible-looking output that doesn't handle edge cases. Fix: Always provide verification methods."
+    },
+    {
+      "question": "What is the 'infinite exploration' failure pattern?",
+      "answer": "Asked Claude to 'investigate' without scoping; context fills with reads. Fix: Scope investigations narrowly or use subagents."
+    },
+    {
+      "question": "What are the five operational principles from Boris's workflow?",
+      "answer": "1) Context is the Constraint, 2) Parallelization Over Optimization, 3) Plan Mode Discipline, 4) Self-Evolving Documentation, 5) Verification Infrastructure"
+    },
+    {
+      "question": "How do developers set up parallel sessions using git?",
+      "answer": "Use git worktrees: 'git worktree add ../auth-feature feature/auth'. Each worktree is a separate directory with its own Claude session."
+    },
+    {
+      "question": "What are pro tips for managing parallel sessions?",
+      "answer": "Set up shell aliases (za, zb, zc) to hop between worktrees. Keep a dedicated 'analysis' worktree for logs/queries. Color-code terminal tabs."
+    },
+    {
+      "question": "What is the 'notes directory pattern' for CLAUDE.md?",
+      "answer": "Tell Claude to maintain a notes directory for every task/project, updated after every PR. Point CLAUDE.md at it for project-specific context that accumulates."
+    },
+    {
+      "question": "Where should project-agnostic skills be stored?",
+      "answer": "In ~/.claude/skills/ (user-level) or maintain a skills-library repo cloned into each project. Commit them to git and reuse across projects."
+    },
+    {
+      "question": "What is the advanced pattern for analytics-engineer-style agents?",
+      "answer": "Build agents that write dbt models, review code, and test changes in dev. These become reusable assets any team member can invoke."
+    },
+    {
+      "question": "What is the advanced permission routing pattern some team members use?",
+      "answer": "Route permission requests through an Opus 4.5 hook that scans for attacks and auto-approves safe operations—letting Claude work autonomously while maintaining security."
+    },
+    {
+      "question": "How can you use Claude Code for spaced-repetition learning?",
+      "answer": "Build a skill where you explain your understanding, Claude asks follow-up questions to fill gaps, and stores the result for active recall practice."
+    },
+    {
+      "question": "What is the connection between context window management and parallel sessions?",
+      "answer": "Each session has an isolated context window. This prevents context pollution from unrelated tasks and allows each workstream to maintain focused memory."
+    },
+    {
+      "question": "What does 'throw more compute at problems' mean in practice?",
+      "answer": "Append 'use subagents' to requests where you want Claude to parallelize work across multiple subagents tackling different aspects simultaneously."
+    },
+    {
+      "question": "How do MCP integrations enable autonomous problem solving?",
+      "answer": "Enable MCP for Slack, Google Drive, Notion so Claude can pull context directly. Zero context switching—Claude reads source material and investigates autonomously."
+    },
+    {
+      "question": "What is the meta-pattern behind most Claude Code failures?",
+      "answer": "Context pollution—either too much irrelevant information or failed approaches cluttering the conversation. When in doubt, start fresh."
+    }
+  ]
+}

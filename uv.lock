@@ -1,0 +1,13 @@
+version = 1
+revision = 1
+requires-python = ">=3.10"
+
+[[package]]
+name = "flashcards-simulator"
+version = "1.0.0"
+source = { virtual = "." }
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = []

@@ -1,0 +1,126 @@
+{
+  "topic": "Selling Agentic AI Services to Enterprises",
+  "description": "Flashcards from Chapter 1: The AI Agent Factory Paradigm - Selling Agentic AI Services to Enterprises (Updated Feb 2026)",
+  "cards": [
+    {
+      "question": "What percentage of enterprises are already running pilots on agentic AI according to McKinsey's 2025 survey?",
+      "answer": "More than 80% of C-suite executives are running agentic AI pilots, with 12% having already scaled deployments across multiple functions."
+    },
+    {
+      "question": "What is the 'Gen AI Paradox'?",
+      "answer": "The Gen AI Paradox is when more than three-quarters of organizations report using generative AI in at least one business function, yet a similar share have reported seeing no material impact on earnings—broad adoption with limited bottom-line results."
+    },
+    {
+      "question": "What are the two forces reshaping the technology services market according to McKinsey?",
+      "answer": "Force 1: Market Compression (20-30% contraction as enterprises bring work in-house with AI). Force 2: New Value Pools ($100-400 billion in incremental spending on Agentic AI Workflow Services and Business Function Transformation)."
+    },
+    {
+      "question": "What are the six core selection factors enterprises use when choosing an agentic AI service provider?",
+      "answer": "1) Ability to Customize Solutions, 2) Partnership Ecosystem and IP, 3) Consultative Sales Engine, 4) Domain Expertise, 5) Line of Business-Focused Delivery, 6) Outcome-Based Pricing and Commercial Models."
+    },
+    {
+      "question": "What are the three core challenges that prevent enterprises from scaling agentic AI?",
+      "answer": "1) Integration Complexity (connecting with existing enterprise systems), 2) Limited Technical Expertise (skills gap in LLMs and multiagent systems), 3) Security Vulnerabilities (autonomous agents creating new risks)."
+    },
+    {
+      "question": "What are the four competitive positions in the Snakes and Ladders framework for agentic AI providers?",
+      "answer": "Layer 2: Agentic AI Enabler (infrastructure partner). Layer 3 Entry: Packaged Agent Implementer (implementation partner). Layer 3 Advanced: Custom Agent Developer (solutions partner). Layer 4: End-to-End Workflow Disruptor (transformation partner)."
+    },
+    {
+      "question": "What are the five foundational capabilities that distinguish leading agentic AI service providers?",
+      "answer": "1) Reimagine Positioning Around Agentic-First Opportunities, 2) Build Proprietary Solutions to Orchestrate, Adapt, and Scale, 3) Lead with Consultative, Domain-Driven Go-to-Market Models, 4) Redesign Operating Model and Talent, 5) Reinvent Commercial Models to Align with Impact."
+    },
+    {
+      "question": "What percentage of enterprises prefer alternative pricing models over traditional time-and-materials?",
+      "answer": "More than 70% of enterprises expressed preference for alternative pricing models like subscription-based, fixed-price, or gain-share models instead of traditional hourly/daily rates."
+    },
+    {
+      "question": "What are the three new pricing models for agentic AI services?",
+      "answer": "1) Subscription-Based Models (flat monthly fee per pod), 2) Fixed-Price Models (clear deliverables and outcomes), 3) Gain-Share Models (fees linked directly to measurable impact like cost savings or productivity gains)."
+    },
+    {
+      "question": "What are the four key types of partners needed in the agentic AI ecosystem?",
+      "answer": "1) Hyperscalers (AWS, Azure, GCP) for infrastructure and scale, 2) LLM providers (OpenAI, Anthropic) for AI capabilities, 3) Vertical specialists for domain expertise, 4) SaaS vendors for workflow integration."
+    },
+    {
+      "question": "What are the four areas where enterprises are focusing their agentic AI investments?",
+      "answer": "1) Technology and Engineering Function Agents (testing, root cause analysis, DevOps), 2) Customer-Facing Agents (content creation, sales pitch assistance), 3) Back-End Function Agents (call center, legal services, ticket routing), 4) Vertical-Specific Process Agents (healthcare, logistics, insurance, banking)."
+    },
+    {
+      "question": "What percentage of current roles' work could be taken on by agents over the next three years according to enterprises?",
+      "answer": "Enterprises believe 15-30% of their current roles' work could be taken on by agents over the next three years, focusing on augmentation rather than replacement."
+    },
+    {
+      "question": "How should you tailor your sales pitch for a CFO?",
+      "answer": "Focus on financial metrics: FTE equivalent savings, ROI timeline (typically 12 months), annual productivity gains in dollar terms, and cost reduction. Example: 'Enterprises we work with see 15-30% of knowledge workers' tasks handled by agents, translating to $X million in annual productivity gains.'"
+    },
+    {
+      "question": "How should you tailor your sales pitch for a COO?",
+      "answer": "Focus on operations: efficiency gains, scale, accuracy rates, and resolution time. Example: 'Our agentic solutions handle routine processes at 90%+ accuracy, freeing your teams for strategic work. One client reduced resolution time by 50% in the first quarter.'"
+    },
+    {
+      "question": "How should you tailor your sales pitch for a CIO/CTO?",
+      "answer": "Focus on technology concerns: integration with existing systems, technical expertise gap in LLMs and multiagent architectures, and security through built-in governance, agent observability, compliance controls, and defined human-agent handoffs."
+    },
+    {
+      "question": "How should you tailor your sales pitch for a CEO?",
+      "answer": "Focus on strategic value: competitive differentiation, enterprise transformation (not just cost savings), new capabilities, and how companies mastering human-agent operating models will dominate their industries."
+    },
+    {
+      "question": "What are the three value drivers to structure your ROI framework around?",
+      "answer": "1) Cost Reduction (FTE savings, operational efficiency, error reduction), 2) Revenue Growth (faster time-to-market, improved customer satisfaction, new service capabilities), 3) Strategic Value (competitive differentiation, scalability, 24/7 operations)."
+    },
+    {
+      "question": "How do you handle the objection 'We tried AI before and it didn't work'?",
+      "answer": "Acknowledge the Gen AI Paradox: 'More than three-quarters of companies report no material earnings impact from gen AI. The difference with agentic AI is it completes entire workflows autonomously, not just assists. We focus on measurable outcomes, not experiments.'"
+    },
+    {
+      "question": "How do you handle the objection 'We're worried about replacing jobs'?",
+      "answer": "Emphasize augmentation: 'Enterprises believe 15-30% of current work can be handled by agents—not 100%. The goal is augmentation, not replacement. People shift from execution tasks to enablement activities like strategy and stakeholder engagement.'"
+    },
+    {
+      "question": "How do you handle the objection 'We don't have the budget'?",
+      "answer": "Offer outcome-based pricing: 'More than 70% of enterprises prefer outcome-based pricing. We offer gain-share arrangements where fees are tied directly to measurable savings. If we don't deliver value, you don't pay full price.'"
+    },
+    {
+      "question": "What are the five phases of the agentic AI implementation roadmap?",
+      "answer": "1) Discovery and Strategy (4-6 weeks), 2) Rapid Prototyping (6-8 weeks), 3) Pilot Deployment (8-12 weeks), 4) Scaled Deployment (3-6 months), 5) Ongoing Operations (agent operation center management, performance monitoring, retraining cycles)."
+    },
+    {
+      "question": "What is an Agent Operation Center?",
+      "answer": "A centralized hub for managing agent performance, retraining cycles, and exception handling. It's part of the new organizational structure for the agentic era, ensuring scalable, governed adoption across clients."
+    },
+    {
+      "question": "What is a Human-Agent Delivery Pod?",
+      "answer": "A cross-functional team combining human workers with AI agents for service delivery, with centralized governance through an AI command center that tracks agent performance, retraining cycles, and exception management."
+    },
+    {
+      "question": "What is the estimated market opportunity for agentic AI services by the end of the decade?",
+      "answer": "McKinsey estimates $100 billion to $400 billion in new spending on agentic AI services by the end of the decade, on top of the existing technology services market."
+    },
+    {
+      "question": "What are the five industries driving more than 70% of the agentic AI opportunity?",
+      "answer": "Financial services, healthcare, technology, telecommunications, and manufacturing—these five industries are particularly well suited to automation and drive the majority of the opportunity."
+    },
+    {
+      "question": "What is the shift in buying power for agentic AI solutions?",
+      "answer": "Buying power is shifting from IT departments to business units. You now need to convince COOs (efficiency), CFOs (ROI), Business Unit Leaders (competitive advantage), and CHROs (workforce transformation), not just CIOs."
+    },
+    {
+      "question": "What is the critical success factor warning for Capability 2 (Build Proprietary Solutions)?",
+      "answer": "Without observability, governance, and adaptability, you risk deploying opaque systems that behave unpredictably, leading to compliance breaches, quality lapses, and costly remediation that erodes credibility and margin."
+    },
+    {
+      "question": "What should you avoid when positioning AI solutions to enterprises?",
+      "answer": "Avoid positioning AI as a 'horizontal capability'—domain specificity is a critical success factor. Also avoid traditional sequential delivery which slows adoption—use agile development instead."
+    },
+    {
+      "question": "What is the definition of a Digital FTE?",
+      "answer": "A Digital FTE (Full-Time Equivalent) is an AI system that delivers work output equivalent to a human employee, functioning as a specialized team member that multiplies capacity."
+    },
+    {
+      "question": "What is the definition of Agentic AI?",
+      "answer": "Agentic AI refers to artificial intelligence systems that can autonomously plan, decide, and act to achieve goals with minimal human oversight, completing entire workflows rather than just assisting with tasks."
+    }
+  ]
+}

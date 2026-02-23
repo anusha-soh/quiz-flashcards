@@ -1,0 +1,126 @@
+{
+  "topic": "Plugins: Discover and Install",
+  "description": "Claude Code plugins for bundling and sharing capabilities",
+  "cards": [
+    {
+      "question": "What is a plugin in Claude Code?",
+      "answer": "A plugin bundles multiple Claude Code components into one installable package: Skills, Commands (slash commands), Agents (subagents), Hooks (event automation), and MCP servers (external integrations)."
+    },
+    {
+      "question": "What are the five main components a plugin can bundle?",
+      "answer": "1) Skills - autonomous capabilities, 2) Commands - slash commands like /commit-commands:commit, 3) Agents - specialized subagents, 4) Hooks - event automation, 5) MCP servers - external integrations like GitHub or Slack."
+    },
+    {
+      "question": "Why use plugins instead of building from scratch?",
+      "answer": "Plugins follow the principle: check what exists before building from scratch. Instead of manually configuring MCP servers, creating skills, and setting up hooks separately, you install one plugin and everything works together."
+    },
+    {
+      "question": "How do you access the plugin marketplace in Claude Code?",
+      "answer": "Run the /plugin command. This opens the Plugin Manager UI with tabs: Discover (browse available), Installed (see what's installed), Marketplaces (manage sources), and Errors (debug issues)."
+    },
+    {
+      "question": "What are the two ways to install a plugin?",
+      "answer": "1) Use the UI: Run /plugin, go to Discover tab, find plugin, press Enter, choose scope. 2) Command line: /plugin install plugin-name@marketplace-name (e.g., /plugin install commit-commands@claude-plugins-official)."
+    },
+    {
+      "question": "What are the three installation scopes for plugins?",
+      "answer": "1) User - just you, all projects (stored in ~/.claude/), 2) Project - everyone on this repo (stored in .claude/settings.json), 3) Local - just you, this repo only (local settings)."
+    },
+    {
+      "question": "What is the recommended plugin scope strategy?",
+      "answer": "Start with User scope for personal tools, and Project scope for team standards."
+    },
+    {
+      "question": "How do you manage installed plugins (disable, enable, uninstall)?",
+      "answer": "Disable: /plugin disable plugin-name@marketplace-name. Enable: /plugin enable plugin-name@marketplace-name. Uninstall: /plugin uninstall plugin-name@marketplace-name."
+    },
+    {
+      "question": "What are the four main categories of plugins in the official marketplace?",
+      "answer": "1) Code intelligence (typescript-lsp, python-lsp, rust-analyzer-lsp), 2) External integrations (github, slack, linear, notion, figma), 3) Development workflows (commit-commands, pr-review-toolkit), 4) Output styles (explanatory-output-style, learning-output-style)."
+    },
+    {
+      "question": "What do code intelligence plugins provide?",
+      "answer": "They use the Language Server Protocol (LSP) to provide: jump to definitions, find all references, and see type errors immediately after edits."
+    },
+    {
+      "question": "What is required for LSP plugins to work?",
+      "answer": "The language server binary must be installed on your system. For example: typescript-lsp requires typescript-language-server, python-lsp requires pyright-langserver, rust-analyzer-lsp requires rust-analyzer."
+    },
+    {
+      "question": "How do you add a new plugin marketplace?",
+      "answer": "Use /plugin marketplace add followed by: owner/repo (for GitHub), a URL (for GitLab/other hosts), or a local path (./my-marketplace for local development)."
+    },
+    {
+      "question": "What is the official Anthropic plugins repository?",
+      "answer": "anthropics/claude-plugins-official - Add it with: /plugin marketplace add anthropics/claude-plugins-official. This gives access to all officially maintained plugins."
+    },
+    {
+      "question": "When should you use plugins vs. build custom solutions?",
+      "answer": "For standard tasks (git, GitHub, Slack) - install existing plugin. For team-specific workflows - check marketplace first, then build custom. Rule of thumb: Check the marketplace before building from scratch."
+    },
+    {
+      "question": "What is the directory structure of a plugin?",
+      "answer": "my-plugin/ with: .claude-plugin/plugin.json (required manifest), skills/ (SKILL.md files), agents/ (subagent definitions), hooks/hooks.json (hook configs), .mcp.json (MCP server configs), README.md."
+    },
+    {
+      "question": "What is critical about plugin directory structure?",
+      "answer": "Components go at the ROOT level, not inside .claude-plugin/. The .claude-plugin/ folder only contains the manifest (plugin.json)."
+    },
+    {
+      "question": "What are the minimum required fields in a plugin.json manifest?",
+      "answer": "Four fields: name, description, version, and author (with name). Example: {\"name\": \"my-skills\", \"description\": \"My skills collection\", \"version\": \"1.0.0\", \"author\": {\"name\": \"Your Name\"}}"
+    },
+    {
+      "question": "How do you test a plugin locally during development?",
+      "answer": "Use the --plugin-dir flag: claude --plugin-dir ./your-plugin-folder. This loads the plugin without installing it."
+    },
+    {
+      "question": "What is the difference between a plugin and a marketplace?",
+      "answer": "A plugin is a folder with skills, agents, hooks, MCP configs (like an app). A marketplace is a catalog listing multiple plugins (like an app store)."
+    },
+    {
+      "question": "Why have marketplaces instead of just sharing plugin repos directly?",
+      "answer": "Marketplaces provide: Discovery (browse what's available), Organization (group related plugins), and Updates (version plugins and notify users of updates)."
+    },
+    {
+      "question": "How do you create your own marketplace?",
+      "answer": "Create a marketplace.json in your .claude-plugin/ folder with: name, owner, and plugins array (each with name, source, description). Then push to GitHub and others can add it with /plugin marketplace add your-username/your-repo."
+    },
+    {
+      "question": "What are the three plugin distribution options?",
+      "answer": "1) GitHub: /plugin marketplace add owner/repo (best for teams, open source), 2) GitLab/Other: /plugin marketplace add https://... (enterprise), 3) Local: /plugin marketplace add ./path (testing)."
+    },
+    {
+      "question": "What is the core concept of plugins?",
+      "answer": "Plugins are bundled packages that combine multiple Claude Code capabilities (skills, agents, hooks, commands, MCP) into single installable units. Check marketplaces before building custom solutions; reuse is strategic, reinvention is waste."
+    },
+    {
+      "question": "What is the 'Composition Over Creation' mental model?",
+      "answer": "Existing plugins solve common workflow needs (design, testing, document processing)—leverage community intelligence before building custom solutions."
+    },
+    {
+      "question": "What is the 'Bundle Intelligence' mental model?",
+      "answer": "A plugin's manifest declares its components, allowing one install to add skills, agents, hooks, commands, and MCP together."
+    },
+    {
+      "question": "What is the 'Marketplace-First Discovery' mental model?",
+      "answer": "Start with Anthropic's skills repository (anthropics/claude-plugins-official) and custom marketplaces before considering custom development."
+    },
+    {
+      "question": "What are common mistakes when working with plugins?",
+      "answer": "1) Building capabilities from scratch without checking marketplaces, 2) Creating 'mega-skills' that do too much instead of focused composable skills, 3) Writing vague skill descriptions, 4) Treating components as separate instead of bundling them together."
+    },
+    {
+      "question": "What does the commit-commands plugin do?",
+      "answer": "It helps with git workflows. After installing, you can run /commit-commands:commit which stages changes, generates a commit message based on the diff, and creates the commit automatically."
+    },
+    {
+      "question": "How do you see what plugins are installed?",
+      "answer": "Run /plugin and go to the Installed tab to see all installed plugins."
+    },
+    {
+      "question": "What happens when you install a plugin?",
+      "answer": "The plugin downloads and installs, new commands become available immediately, and the plugin appears in your Installed tab."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "topic": "Hooks: Event-Driven Automation",
+  "description": "Claude Code hooks for automating workflows and enforcing rules",
+  "cards": [
+    {
+      "question": "What are hooks in Claude Code?",
+      "answer": "Hooks are commands that run automatically when Claude performs specific actions. They guarantee behaviors happen every time (like formatting code after edits) without relying on Claude remembering to do them."
+    },
+    {
+      "question": "Why use hooks instead of just telling Claude what to do?",
+      "answer": "When you tell Claude to do something, it might forget. Hooks guarantee actions happen because they're your code running automatically, not Claude choosing to run them. They turn suggestions into enforced rules."
+    },
+    {
+      "question": "What are the five main hook events in Claude Code?",
+      "answer": "1) PreToolUse (before a tool runs), 2) PostToolUse (after a tool completes), 3) UserPromptSubmit (when you submit a prompt), 4) SessionStart (when Claude Code starts), 5) SessionEnd (when session closes)."
+    },
+    {
+      "question": "When does the PreToolUse hook fire and what is it used for?",
+      "answer": "PreToolUse fires BEFORE a tool runs. Common uses: validate commands, block dangerous operations (like editing .env files), and modify tool inputs."
+    },
+    {
+      "question": "When does the PostToolUse hook fire and what is it used for?",
+      "answer": "PostToolUse fires AFTER a tool completes. Common uses: format code (like running Prettier after file edits), run tests, and log activity."
+    },
+    {
+      "question": "When does the UserPromptSubmit hook fire and what is it used for?",
+      "answer": "UserPromptSubmit fires when you submit a prompt. Common uses: add context to prompts, validate input, and inject system information."
+    },
+    {
+      "question": "When does the SessionStart hook fire and what is it used for?",
+      "answer": "SessionStart fires when Claude Code starts. Common uses: load environment variables, show project information, and set up the session context."
+    },
+    {
+      "question": "What is the basic pattern of how hooks work?",
+      "answer": "Event fires → Hook script runs → Script receives JSON input via stdin → Script produces output via stdout → Output gets injected into Claude's context."
+    },
+    {
+      "question": "How do hooks receive input and produce output?",
+      "answer": "Hooks receive JSON input via stdin (standard input) and produce output via stdout (standard output). The output gets injected into Claude's context."
+    },
+    {
+      "question": "What do hook exit codes mean?",
+      "answer": "Exit code 0 = Success (stdout processed). Exit code 2 = Block the action (show error). Any other exit code = Non-blocking warning."
+    },
+    {
+      "question": "What are the two ways to configure hooks?",
+      "answer": "1) Use the /hooks command (easiest) - opens interactive menu to select event, matcher, and command. 2) Edit .claude/settings.json directly with hook configuration."
+    },
+    {
+      "question": "Where are hooks configured in Claude Code?",
+      "answer": "Hooks are configured in .claude/settings.json with the structure: {\"hooks\": {\"EventName\": [{\"matcher\": \"ToolPattern\", \"hooks\": [{\"type\": \"command\", \"command\": \"your-command\"}]}]}}"
+    },
+    {
+      "question": "What is a matcher in hook configuration?",
+      "answer": "A matcher specifies which tools trigger the hook. Examples: \"Bash\" (only Bash tool), \"Write|Edit\" (Write OR Edit tools), \"Notebook.*\" (all Notebook tools), \"\" or omitted (all tools)."
+    },
+    {
+      "question": "What would a PostToolUse hook with matcher \"Write|Edit\" do?",
+      "answer": "It would run after every Write OR Edit tool completes. This is commonly used to run code formatters like Prettier after Claude edits files."
+    },
+    {
+      "question": "What is the key difference between hooks and skills/MCP?",
+      "answer": "Hooks add AUTOMATION to workflows (running commands automatically when events occur). Skills and MCP add new CAPABILITIES (new tools or knowledge). They are complementary, not overlapping."
+    },
+    {
+      "question": "What is a practical example of a SessionStart hook?",
+      "answer": "A SessionStart hook that shows the git branch and last commit message when Claude Code starts, automatically providing project context."
+    },
+    {
+      "question": "How would you create a hook to log all Bash commands Claude runs?",
+      "answer": "Use a PreToolUse hook with matcher \"Bash\" that runs a command like: jq -r '\"\\(.tool_input.command) - \\(.tool_input.description)\"' >> ~/.claude/bash-log.txt"
+    },
+    {
+      "question": "What JSON fields do PreToolUse and PostToolUse hooks receive?",
+      "answer": "They receive: session_id, cwd, hook_event_name, tool_name, and tool_input (which contains the command and description of the tool being run)."
+    },
+    {
+      "question": "How do you block a dangerous action using a hook?",
+      "answer": "Print an error message to stderr and exit with code 2: echo \"Blocked: dangerous command\" >&2; exit 2"
+    },
+    {
+      "question": "What is the benefit of encoding rules as hooks instead of prompts?",
+      "answer": "Prompts are suggestions Claude might forget. Hooks are app-level code that executes every time, turning suggestions into guaranteed behaviors."
+    }
+  ]
+}

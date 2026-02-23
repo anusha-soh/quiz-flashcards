@@ -1,0 +1,10 @@
+[project]
+name = "flashcards-simulator"
+version = "1.0.0"
+description = "A minimal, dark-themed flashcards simulator"
+readme = "FLASHCARDS-README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = []

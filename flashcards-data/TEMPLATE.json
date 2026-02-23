@@ -1,0 +1,14 @@
+{
+  "topic": "Your Topic Name Here",
+  "description": "Optional: Add a brief description of this topic",
+  "cards": [
+    {
+      "question": "What is your first question?",
+      "answer": "Write the answer here."
+    },
+    {
+      "question": "What is your second question?",
+      "answer": "Write the answer here."
+    }
+  ]
+}

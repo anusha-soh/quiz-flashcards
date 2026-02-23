@@ -1,0 +1,126 @@
+{
+  "topic": "Ralph Wiggum Loop: Autonomous Iteration Workflows",
+  "description": "Claude Code plugin for autonomous iteration - running tasks, checking results, and self-correcting until completion",
+  "cards": [
+    {
+      "question": "What is Ralph Wiggum Loop?",
+      "answer": "A Claude Code plugin that enables autonomous iteration—Claude runs a task, checks results, identifies problems, fixes them, and repeats until completion criteria are met, all without manual intervention."
+    },
+    {
+      "question": "What problem does Ralph Wiggum Loop solve?",
+      "answer": "Iteration fatigue—the manual overhead of copying errors, pasting them back to Claude, waiting for responses, and repeating this cycle many times during tasks like linting fixes, framework upgrades, or test-driven refactoring."
+    },
+    {
+      "question": "What are the three hidden costs of manual iteration?",
+      "answer": "1) Waiting time (sitting idle while Claude processes), 2) Context switching (breaking flow to check output and copy errors), 3) Error transcription (typos and missed details when manually copying output)."
+    },
+    {
+      "question": "When should you use Ralph Wiggum Loop?",
+      "answer": "When you expect 10+ iterations, success is objective and verifiable (tests passing, build succeeding), and no human judgment is required. Rule of thumb: if more than 10 iterations expected, Ralph Loop saves time."
+    },
+    {
+      "question": "What technical mechanism does Ralph Wiggum Loop use?",
+      "answer": "The Stop hook—it intercepts Claude Code's normal exit behavior and reinjects continuation prompts asking 'Did it work? If not, fix and continue' until completion criteria are met."
+    },
+    {
+      "question": "What is a completion promise?",
+      "answer": "Text that signals task completion (e.g., '0 problems', 'All tests passing'). The Stop hook checks for this exact string in Claude's output using exact string matching to determine if the task is done."
+    },
+    {
+      "question": "What is --max-iterations and why is it critical?",
+      "answer": "A safety limit preventing infinite loops. It's your primary safety net because completion promises use fragile exact string matching and cannot be changed during runtime."
+    },
+    {
+      "question": "Can you change the completion promise while a loop is running?",
+      "answer": "No. The --completion-promise parameter is static—set once at loop start. You cannot modify it mid-loop, add it after starting, or use multiple conditions. This is why getting it right initially is critical."
+    },
+    {
+      "question": "How do you install the Ralph Wiggum plugin?",
+      "answer": "First add marketplace: '/plugin marketplace add anthropics/claude-plugins-official'. Then install: '/plugin install ralph-loop@claude-plugins-official' or use the interactive '/plugin' command."
+    },
+    {
+      "question": "What commands become available after installing Ralph Wiggum?",
+      "answer": "/ralph-loop (to start autonomous iteration) and /cancel-ralph (to stop a running loop)."
+    },
+    {
+      "question": "What are good use cases for Ralph Wiggum Loop?",
+      "answer": "Framework upgrades (Next.js 14→15), test-driven refactoring, linting/type error resolution, deployment debugging, and migration projects—tasks with clear success signals and 10+ expected iterations."
+    },
+    {
+      "question": "What are poor use cases for Ralph Wiggum Loop?",
+      "answer": "Tasks requiring human judgment (strategy, aesthetics, priorities), exploratory research, creative work, multi-goal tasks, and tasks requiring external input (API keys, approvals)."
+    },
+    {
+      "question": "What is the embedded promise pattern?",
+      "answer": "Explicitly instructing Claude to output a completion marker like '<promise>DONE</promise>' when complete. This is more reliable than relying on unpredictable tool output because you control the exact completion signal."
+    },
+    {
+      "question": "Write a Ralph Loop command using the embedded promise pattern.",
+      "answer": "/ralph-loop \"Fix all ESLint errors. Output <promise>LINT_COMPLETE</promise> when done.\" --max-iterations 20 --completion-promise \"LINT_COMPLETE\""
+    },
+    {
+      "question": "What are appropriate --max-iterations values?",
+      "answer": "Simple tasks (5-10 errors): 15-20. Medium (10-30 errors): 30-40. Complex (50+ errors): 50-80. Start conservative and increase if needed, or break into smaller chunks."
+    },
+    {
+      "question": "What are typical API costs for Ralph Wiggum Loop sessions?",
+      "answer": "14-hour session: $50-100. 30-iteration React migration: $30-40. 80-iteration refactor: $80-150. Always monitor spending and use version control checkpoints."
+    },
+    {
+      "question": "When should you cancel a Ralph Loop with /cancel-ralph?",
+      "answer": "When the same error repeats 3+ times (Claude is stuck), iteration count grows faster than progress, Claude makes unrelated changes, or external dependency issues occur (API keys, network, permissions)."
+    },
+    {
+      "question": "What safety guardrails should you use with Ralph Wiggum Loop?",
+      "answer": "Always set --max-iterations, start conservative, monitor API spending, use incremental approach (break large tasks), test on small scope first, and use version control checkpoints."
+    },
+    {
+      "question": "What should you do before starting a Ralph Loop?",
+      "answer": "Create a git checkpoint: 'git checkout -b feature-branch && git commit -am \"Checkpoint before Ralph Loop\"'. This allows easy rollback if the loop produces unwanted changes."
+    },
+    {
+      "question": "What should CLAUDE.md include before running Ralph Loop?",
+      "answer": "Project structure, testing commands, build commands, and coding conventions. Better context means fewer wasted iterations."
+    },
+    {
+      "question": "How do you monitor Ralph Loop progress?",
+      "answer": "Check every 15 minutes for iteration count, review after 30 minutes what Claude attempted, watch for different errors (not repeating), code changes in git diff, and completion promise getting closer."
+    },
+    {
+      "question": "What should you do when a Ralph Loop completes?",
+      "answer": "1) Check if completion criteria was actually met, 2) Review changes with git diff, 3) Test manually to verify results, 4) Analyze the iteration path to learn what Claude struggled with."
+    },
+    {
+      "question": "Can Ralph Wiggum Loop run overnight unattended?",
+      "answer": "Technically yes, but not recommended unless: task is well-scoped and tested on smaller scope, cost monitoring alerts are set up, you're comfortable with $100+ API spend, and version control allows easy rollback."
+    },
+    {
+      "question": "What happens if you lose internet connection during a loop?",
+      "answer": "The loop stops. Claude Code requires persistent connection. When you reconnect, you can restart the loop—Claude will see previous attempts in the conversation history."
+    },
+    {
+      "question": "Can you run multiple Ralph Loops in parallel?",
+      "answer": "Yes, in separate Claude Code sessions. Each loop operates independently."
+    },
+    {
+      "question": "What is the golden rule for Ralph Wiggum Loop?",
+      "answer": "Use when success is objective, verifiable, and deterministic—measurable by tools, NOT human judgment."
+    },
+    {
+      "question": "How does Ralph Wiggum Loop connect to the Digital FTE vision?",
+      "answer": "It demonstrates autonomous execution—a core capability of Digital FTEs. The pattern (start with goal, work independently, self-correct, signal when human judgment needed) powers production AI employees like sales agents, support agents, and DevOps agents."
+    },
+    {
+      "question": "What is the philosophy behind Ralph Wiggum Loop?",
+      "answer": "Ralph Loop is a powerful tool, not autopilot. You remain responsible for the outcome. It automates iteration, not judgment—you orchestrate (define goal, set guardrails, review results) while Claude executes."
+    },
+    {
+      "question": "What common mistakes should you avoid with Ralph Wiggum Loop?",
+      "answer": "Running without --max-iterations, using vague completion promises, using for tasks requiring human judgment, relying on unpredictable tool output instead of embedded promises, using for multi-goal tasks, not using version control, and blindly accepting results without review."
+    },
+    {
+      "question": "How does Ralph Wiggum Loop compare to GitHub Copilot Workspace or Cursor's Agent mode?",
+      "answer": "Similar concept (autonomous iteration), different implementation. Ralph Loop uses Stop hooks to reinject prompts in Claude Code. Copilot Workspace is task-specific. Cursor's Agent mode handles multi-file editing with autonomous planning."
+    }
+  ]
+}

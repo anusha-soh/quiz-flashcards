@@ -1,0 +1,154 @@
+{
+  "topic": "Nine Pillars of AIDD",
+  "description": "AI-Driven Development: Nine characteristics, nine enabling pillars, and M-Shaped developer profile",
+  "cards": [
+    {
+      "question": "What is AI-Driven Development (AIDD)?",
+      "answer": "A specification-first methodology that transforms developers into specification engineers and system architects. Instead of writing code line by line, you write specifications describing what to build, and AI agents generate, test, and refine the implementation."
+    },
+    {
+      "question": "What are the 9 characteristics of AIDD?",
+      "answer": "1. Specification-Driven, 2. AI-Augmented, 3. Agent-Orchestrated, 4. Quality-Gated, 5. Version-Controlled, 6. Human-Verified, 7. Iteratively-Refined, 8. Documentation-Embedded, 9. Production-Ready"
+    },
+    {
+      "question": "What does 'Specification-Driven' mean in AIDD?",
+      "answer": "Requirements and design come first—you define WHAT to build, not HOW to code it. Specifications are the source of truth."
+    },
+    {
+      "question": "What does 'Quality-Gated' mean in AIDD?",
+      "answer": "Automated validation at every step ensures generated code meets requirements. Tests verify AI output before manual review."
+    },
+    {
+      "question": "What does 'Human-Verified' mean in AIDD?",
+      "answer": "You remain the decision maker, validating and guiding AI output. AI generates, humans validate and approve."
+    },
+    {
+      "question": "What are the Nine Pillars that enable AIDD?",
+      "answer": "1. AI CLI & Coding Agents, 2. Markdown as Programming Language, 3. MCP Standard, 4. AI-First IDEs, 5. Linux Universal Dev Environment, 6. Test-Driven Development, 7. Specification-Driven Development with SpecKit Plus, 8. Composable Vertical Skills, 9. Universal Cloud Deployment"
+    },
+    {
+      "question": "Pillar 1: What are AI CLI & Coding Agents?",
+      "answer": "Command-line AI assistants (Claude Code, Gemini CLI) that run in your terminal, access your codebase directly, and execute commands autonomously as development partners."
+    },
+    {
+      "question": "Pillar 1: What barrier do AI CLI Agents remove?",
+      "answer": "Working alone at your keyboard—reading documentation, debugging in isolation, making architectural decisions solo. AI agents provide a tireless partner who can read your entire codebase, suggest implementations, and write tests."
+    },
+    {
+      "question": "Pillar 2: What is 'Markdown as Programming Language'?",
+      "answer": "In Specification-Driven Development, Markdown-formatted natural language specifications become executable 'source code' for AI agents. You write human-readable specs; AI agents implement them."
+    },
+    {
+      "question": "Pillar 2: What barrier does Markdown as Programming remove?",
+      "answer": "The massive cognitive load of translating human ideas into rigid syntax. When Markdown specs become the source of truth, the barrier between idea and implementation shrinks dramatically."
+    },
+    {
+      "question": "Pillar 3: What is the MCP Standard?",
+      "answer": "Model Context Protocol—a universal protocol that allows AI agents to connect to any MCP-compliant tool, database, or service. Think of it as USB for AI—one standard interface that works everywhere."
+    },
+    {
+      "question": "Pillar 3: What barrier does MCP remove?",
+      "answer": "Tool integration complexity. Before MCP, each AI integration required custom code. MCP standardizes this—once a tool supports MCP, any MCP-capable AI agent can use it immediately."
+    },
+    {
+      "question": "Pillar 4: What are AI-First IDEs?",
+      "answer": "Development environments (Zed, Cursor) designed from the ground up with AI as a core workflow component—not bolt-on features added to legacy editors."
+    },
+    {
+      "question": "Pillar 4: What barrier do AI-First IDEs remove?",
+      "answer": "Friction between human and AI workflows. Traditional IDEs were designed for humans working alone; AI-first IDEs reimagine the entire experience around human-AI collaboration."
+    },
+    {
+      "question": "Pillar 5: What is the Linux Universal Dev Environment?",
+      "answer": "Bash shell standardization across all platforms—WSL2 on Windows, native terminals on Mac/Linux, cloud development environments—creating one consistent command-line interface everywhere."
+    },
+    {
+      "question": "Pillar 5: What barrier does Linux Universal Dev Environment remove?",
+      "answer": "Platform fragmentation. Windows, Mac, and Linux developers no longer live in different worlds. The same Bash commands work everywhere, so AI agents can write shell scripts once that run on any machine."
+    },
+    {
+      "question": "Pillar 6: What is Test-Driven Development (TDD)?",
+      "answer": "A methodology where you write tests BEFORE implementation code. Tests define expected behavior; code is written to pass those tests."
+    },
+    {
+      "question": "Pillar 6: What barrier does TDD remove?",
+      "answer": "Fear of breaking things while moving fast, especially with AI-generated code. You can't manually verify every line an AI writes—but you can verify that it passes comprehensive tests."
+    },
+    {
+      "question": "Pillar 7: What is Specification-Driven Development with SpecKit Plus?",
+      "answer": "A professional methodology where Markdown specifications are the source of truth for all development work. SpecKit Plus provides templates, workflows, and tools for managing specs, plans, and tasks in a structured way."
+    },
+    {
+      "question": "Pillar 7: What barrier does SDD with SpecKit Plus remove?",
+      "answer": "Ad-hoc development chaos and requirements drift. SDD creates a standardized format for specifications that both humans can read and AI agents can execute."
+    },
+    {
+      "question": "Pillar 8: What are Composable Vertical Skills?",
+      "answer": "Reusable domain expertise modules that AI coding agents can load and apply to specific problems. Like libraries for traditional programming, but these are expertise packages for AI agents."
+    },
+    {
+      "question": "Pillar 8: What barrier do Composable Vertical Skills remove?",
+      "answer": "Re-solving the same problems repeatedly and lack of deep domain expertise. Experts can encode their knowledge into reusable modules that any AI agent can load."
+    },
+    {
+      "question": "Pillar 9: What is Universal Cloud Deployment?",
+      "answer": "Production-ready distributed systems infrastructure using standardized technologies like Kubernetes (container orchestration), Docker (containerization), Dapr (microservices runtime), Kafka (event streaming), and Ray (distributed computing)."
+    },
+    {
+      "question": "Pillar 9: What barrier does Universal Cloud Deployment remove?",
+      "answer": "Infrastructure complexity and deployment specialization. These technologies make cloud deployment accessible to developers with basic knowledge."
+    },
+    {
+      "question": "What is the 'System Effect' of the Nine Pillars?",
+      "answer": "The pillars depend on each other and amplify each other. Remove any single pillar and the system still works—but with significant gaps. Remove several pillars, and you're back to traditional development with specialist silos."
+    },
+    {
+      "question": "Why is partial adoption (6/9 pillars) problematic?",
+      "answer": "Partial adoption creates gaps; complete adoption creates advantage. Missing pillars become bottlenecks. 6/9 creates competent but gap-riddled capability; 9/9 creates consistent, end-to-end advantage."
+    },
+    {
+      "question": "What is an M-Shaped Developer?",
+      "answer": "A developer with deep expertise in 2-4 complementary domains. Unlike T-shaped developers (one deep expertise), M-shaped developers can design APIs, implement frontends, deploy to cloud, and integrate ML models—all at a professional level."
+    },
+    {
+      "question": "How does an M-Shaped developer differ from a T-Shaped developer?",
+      "answer": "T-Shaped: Deep expertise in one area with broad, shallow knowledge across others. M-Shaped: Deep expertise in 2-4 complementary domains, enabled by AI augmentation."
+    },
+    {
+      "question": "Why was M-Shaped development nearly impossible before AI?",
+      "answer": "Mastering multiple domains was cognitively overwhelming—there weren't enough hours to learn, practice, and maintain mastery across domains. AI augmentation provides expert-level assistance in domains outside your primary expertise."
+    },
+    {
+      "question": "What is a realistic learning pathway for the Nine Pillars?",
+      "answer": "Months 1-6: Foundations (Pillars 1-3: AI agents, Markdown specs, MCP). Months 7-12: Intermediate (Pillars 4-6: AI-first IDEs, Linux env, TDD). Months 13-18: Advanced (Pillars 7-9: SDD, Composable Skills, Cloud deployment). Year 2+: Mastery."
+    },
+    {
+      "question": "How much faster is skill acquisition with AI assistance?",
+      "answer": "3-5x faster with AI as coding partner, due to integrated tooling reducing context-switching and cross-pollination where skills reinforce each other."
+    },
+    {
+      "question": "What historical patterns mirror the AIDD adoption curve?",
+      "answer": "Cloud Computing (2010s), Agile (2000s-2010s), and Mobile-First (2010-2015). In each case, early adopters who embraced complete transformation thrived; partial adopters struggled with fragmented capabilities."
+    },
+    {
+      "question": "What are realistic constraints on M-Shaped development?",
+      "answer": "1. Domain depth still matters (security, regulatory, safety-critical systems require earned expertise). 2. Domain compatibility varies. 3. Organizational context matters. 4. Execution quality still determines outcomes."
+    },
+    {
+      "question": "What technological convergence made AIDD possible?",
+      "answer": "Advanced AI models + structured agent frameworks + modern dev tools + containerization + API-first architectures + open-source ecosystems + DevOps automation + universal dev environments."
+    },
+    {
+      "question": "How many specialists does one M-shaped developer with AIDD replace?",
+      "answer": "4-5 specialists: backend architect, frontend engineer, DevOps engineer, security specialist, and data engineer—coordinated through the nine pillars instead of meetings and handoffs."
+    },
+    {
+      "question": "Which pillar orchestrates all other pillars?",
+      "answer": "Pillar 7 (Specification-Driven Development with SpecKit Plus). It uses Markdown specs (P2), leverages AI agents (P1), enforces TDD (P6), and deploys via cloud (P9)."
+    },
+    {
+      "question": "What is the key insight about M-Shaped development?",
+      "answer": "M-shaped development is a capability multiplier, not a magic solution. It dramatically expands what's possible for individuals and small teams, but domain depth still matters and execution quality determines outcomes."
+    }
+  ]
+}
